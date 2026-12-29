@@ -1,0 +1,4 @@
+[2026-12-28 22:42:28] AdminID: 4 | UPDATED SETTINGS: Online Learning Management System (admin@lms.edu)
+[2026-12-28 23:01:18] AdminID: 7 | DELETED COURSE #1
+[2026-12-28 23:01:31] AdminID: 7 | DELETED USER #2
+[2026-12-28 23:01:42] AdminID: 7 | UPDATED SETTINGS: Online Learning Management System (admin@lms.edu)

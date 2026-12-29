@@ -1,0 +1,33 @@
+[2026-12-27 14:56:52] REGISTER SUCCESS | Email: zarifsyed20@gmail.com | Role: student
+[2026-12-27 14:57:04] LOGIN SUCCESS | Email: zarifsyed20@gmail.com | Role: student
+[2026-12-28 18:30:10] LOGIN SUCCESS | Email: zarifsyed20@gmail.com | Role: student
+[2026-12-28 18:32:08] LOGIN SUCCESS | Email: zarifsyed20@gmail.com | Role: student
+[2026-12-28 18:33:51] LOGIN SUCCESS | Email: zarifsyed20@gmail.com | Role: student
+[2026-12-28 19:50:25] LOGIN SUCCESS | Email: zarifsyed20@gmail.com | Role: student
+[2026-12-28 21:58:25] REGISTER SUCCESS | Email: zarifsyed10@gmail.com | Role: teacher
+[2026-12-28 21:58:46] LOGIN SUCCESS | Email: zarifsyed10@gmail.com | Role: teacher
+[2026-12-28 21:59:12] LOGIN SUCCESS | Email: zarifsyed10@gmail.com | Role: teacher
+[2026-12-28 22:01:04] LOGIN SUCCESS | Email: zarifsyed10@gmail.com | Role: teacher
+[2026-12-28 22:06:18] LOGIN SUCCESS | Email: zarifsyed20@gmail.com | Role: student
+[2026-12-28 22:07:01] LOGIN SUCCESS | Email: zarifsyed10@gmail.com | Role: teacher
+[2026-12-28 22:20:13] LOGIN SUCCESS | Email: zarifsyed10@gmail.com | Role: teacher
+[2026-12-28 22:21:29] LOGIN SUCCESS | Email: zarifsyed20@gmail.com | Role: student
+[2026-12-28 22:22:10] LOGIN SUCCESS | Email: zarifsyed10@gmail.com | Role: teacher
+[2026-12-28 22:30:30] LOGIN FAILED | Email: admin@lms.edu
+[2026-12-28 22:31:07] LOGIN FAILED | Email: admin@lms.edu
+[2026-12-28 22:34:35] LOGIN FAILED | Email: admin@lms.edu
+[2026-12-28 22:34:37] LOGIN FAILED | Email: admin@lms.edu
+[2026-12-28 22:35:25] LOGIN FAILED | Email: admin@lms.edu
+[2026-12-28 22:35:50] LOGIN FAILED | Email: admin@lms.edu
+[2026-12-28 22:38:24] LOGIN FAILED | Email: admin@lms.edu
+[2026-12-28 22:40:52] REGISTER SUCCESS | Email: admin@lms.edu | Role: admin
+[2026-12-28 22:41:07] LOGIN SUCCESS | Email: admin@lms.edu | Role: admin
+[2026-12-28 22:43:14] REGISTER SUCCESS | Email: zarifsyed60@gmail.com | Role: admin
+[2026-12-28 22:43:29] LOGIN SUCCESS | Email: zarifsyed60@gmail.com | Role: admin
+[2026-12-28 22:56:51] LOGIN FAILED | Email: admin@lms.edu
+[2026-12-28 22:58:00] UNAUTHORIZED ADMIN REGISTER BLOCKED | Email: zarifsyed60@gmail.com
+[2026-12-28 22:58:05] UNAUTHORIZED ADMIN REGISTER BLOCKED | Email: zarifsyed60@gmail.com
+[2026-12-28 22:59:15] LOGIN FAILED | Email: admin@lms.edu
+[2026-12-28 22:59:22] LOGIN FAILED | Email: admin@lms.edu
+[2026-12-28 22:59:42] REGISTER SUCCESS | Email: admin@lms.edu | Role: admin
+[2026-12-28 23:00:02] LOGIN SUCCESS | Email: admin@lms.edu | Role: admin

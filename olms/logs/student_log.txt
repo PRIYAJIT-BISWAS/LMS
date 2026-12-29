@@ -1,0 +1,4 @@
+[2026-12-28 19:53:43] UserID: 1 | ENROLLED IN COURSE: Web Development
+[2026-12-28 19:53:59] UserID: 1 | ENROLLED IN COURSE: Database Management
+[2026-12-28 20:09:00] UserID: 1 | COMPLETED QUIZ | Score: 100/100
+[2026-12-28 20:35:19] UserID: 1 | ENROLLED IN COURSE: Programming with C++
